@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jahanvi Gautam --- Portfolio Website
 
-## Getting Started
+This repository contains the source code for my personal portfolio
+website built to showcase my professional experience, analytics
+projects, and technical skills.
 
-First, run the development server:
+The portfolio highlights my work in **Business Analysis, Data Analysis,
+and Business Intelligence**, including case studies, tools used, and my
+professional journey.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+------------------------------------------------------------------------
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Live Website
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+(Deployment link will appear here after Vercel deployment)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+------------------------------------------------------------------------
 
-## Learn More
+## 👩‍💻 About Me
 
-To learn more about Next.js, take a look at the following resources:
+I am a **Technical Consultant at Adobe** with experience working across:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+-   Data Analysis
+-   Business Intelligence
+-   System Investigation
+-   Root Cause Analysis
+-   SQL-based Data Validation
+-   Cross‑functional collaboration with engineering and business teams
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+My work focuses on turning **complex operational data into actionable
+insights** that improve product performance and business
+decision‑making.
 
-## Deploy on Vercel
+------------------------------------------------------------------------
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚙️ Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This portfolio was built using modern web technologies:
+
+-   **Next.js**
+-   **React**
+-   **Tailwind CSS**
+-   **Framer Motion**
+-   **Node.js**
+-   **TypeScript**
+
+------------------------------------------------------------------------
+
+## 📊 Portfolio Sections
+
+The website includes the following sections:
+
+-   **Hero Section** -- Introduction and quick overview
+-   **About** -- Professional background
+-   **Tech Stack** -- Tools and technologies used
+-   **Impact Metrics** -- Key highlights and achievements
+-   **Experience Timeline** -- Professional journey
+-   **Case Studies** -- Analytics projects and problem‑solving
+    approaches
+-   **Contact Section** -- Ways to connect
+
+------------------------------------------------------------------------
+
+## 📁 Project Structure
+
+    app/
+    components/
+    public/
+
+Key components include:
+
+-   Hero
+-   About
+-   TechStack
+-   Impact
+-   Experience
+-   Projects
+-   Contact
+-   Footer
+
+------------------------------------------------------------------------
+
+## 🚀 Deployment
+
+This portfolio is deployed using:
+
+**Vercel**
+
+Deployment steps:
+
+1.  Push the project to GitHub
+2.  Connect the repository to Vercel
+3.  Deploy automatically
+
+------------------------------------------------------------------------
+
+## 📬 Contact
+
+If you'd like to connect or discuss opportunities:
+
+**LinkedIn**\
+https://www.linkedin.com/in/jahanvigautam
+
+**Email**\
+jahanvi1500@gmail.com
+
+------------------------------------------------------------------------
+
+## 📄 Resume
+
+The latest version of my resume is available directly on the portfolio
+website.
+
+------------------------------------------------------------------------
+
+⭐ If you found this project interesting, feel free to explore the code.
